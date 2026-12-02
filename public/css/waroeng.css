@@ -1,0 +1,121 @@
+:root {
+    --cream: #f8f1e3;
+    --brown: #3b2417;
+    --brick: #a5402c;
+    --brick-dark: #86321f;
+    --muted: #6f6a65;
+    --line: #e4d9c3;
+}
+
+body {
+    background: var(--cream);
+    color: var(--brown);
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+h1, h2, h3 { font-weight: 800; letter-spacing: -.01em; }
+a { color: var(--brick); }
+.text-secondary { color: var(--muted) !important; }
+.narrow { max-width: 760px; }
+.narrow-form { max-width: 640px; }
+.auth { max-width: 420px; padding-block: 2rem; }
+.section { padding-block: 2rem; }
+
+.btn-brick { background: var(--brick); border-color: var(--brick); color: #fff; font-weight: 700; }
+.btn-brick:hover, .btn-brick:focus-visible, .btn-brick:active { background: var(--brick-dark) !important; border-color: var(--brick-dark) !important; color: #fff !important; }
+.btn-brick:disabled { background: var(--muted); border-color: var(--muted); color: #fff; }
+
+/* Tenda bergaris di atas etalase warung. */
+.awning { height: 10px; background: repeating-linear-gradient(90deg, var(--brick) 0 28px, #fff 28px 56px); }
+
+.site-nav { background: var(--cream); border-bottom: 2px solid var(--brown); }
+.brand { font-weight: 800; text-transform: uppercase; color: var(--brown); font-size: 1.05rem; }
+
+.hero { padding-block: 3rem; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.hero-status { color: var(--brick); font-weight: 700; }
+.hero-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+.hero-board { background: var(--brown); color: var(--cream); display: flex; flex-direction: column; justify-content: center; padding: 2rem; border: 8px solid #8a6240; }
+.hero-board span { opacity: .75; margin-bottom: .5rem; }
+.hero-board strong { font-size: 1.5rem; border-bottom: 1px dashed rgba(248, 241, 227, .35); padding-block: .35rem; }
+
+/* Daftar harga bergaya papan menu. */
+.price-row { display: flex; align-items: baseline; gap: .5rem; padding-block: .6rem; color: var(--brown); text-decoration: none; }
+.price-row i { flex: 1; border-bottom: 2px dotted #bda888; }
+.price-row:hover span { color: var(--brick); }
+
+.chip { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--brown); border-radius: 99px; color: var(--brown); text-decoration: none; background: transparent; }
+.chip:hover, .chip.active { background: var(--brown); color: var(--cream); }
+.promo { border-left: 5px solid var(--brick); background: #fff; padding: .9rem 1.1rem; margin-bottom: .75rem; display: flex; flex-direction: column; }
+.plain-list { list-style: none; padding: 0; }
+.quote { border-top: 2px solid var(--brown); padding-top: .75rem; }
+.quote footer { color: var(--muted); }
+
+.food-photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+.food-empty { display: flex; align-items: center; justify-content: center; background: #eadcc0; color: var(--brick); font-size: 3rem; font-weight: 800; }
+.thumb { width: 90px; height: 90px; object-fit: cover; border-radius: 6px; }
+.qty { width: 5rem; text-align: center; }
+
+.sheet { display: block; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1rem; margin-bottom: 1rem; color: inherit; text-decoration: none; }
+a.sheet.d-flex { display: flex !important; }
+.total-row { display: flex; justify-content: space-between; border-top: 2px solid var(--brown); margin-block: .75rem; padding-top: .5rem; font-size: 1.15rem; }
+
+.status { display: inline-block; padding: .1rem .55rem; border-radius: 4px; font-size: .8rem; font-weight: 700; background: #eee; color: #333; }
+.status-pending { background: #fdf0c8; color: #6b4e00; }
+.status-confirmed, .status-processing { background: #e5e9f5; color: #243b73; }
+.status-ready, .status-completed { background: #dcefdc; color: #1e5b27; }
+.status-cancelled { background: #f6dcd7; color: #86321f; }
+
+.steps { display: flex; flex-wrap: wrap; gap: .35rem; padding: 0; list-style-position: inside; }
+.steps li { flex: 1 1 120px; border-top: 5px solid var(--line); padding-top: .35rem; font-size: .8rem; color: var(--muted); }
+.steps li.done { border-color: var(--brick); color: var(--brown); font-weight: 700; }
+
+.site-footer { background: var(--brown); color: #e9dec8; padding-block: 2.5rem; margin-top: 2rem; }
+.site-footer a { color: #fff; }
+
+/* Panel pemilik dan kasir */
+.panel { display: grid; grid-template-columns: 230px minmax(0, 1fr); min-height: 100vh; }
+.panel-side { background: var(--brown); color: var(--cream); padding: 1.25rem .9rem; }
+.panel-side nav a, .panel-side nav button { display: flex; gap: .6rem; width: 100%; padding: .55rem .7rem; border: 0; border-radius: 6px; background: none; color: var(--cream); text-decoration: none; text-align: left; }
+.panel-side nav a:hover, .panel-side nav a.active, .panel-side nav button:hover { background: var(--brick); }
+.panel-main { padding: 1.5rem; }
+
+.figures { display: flex; flex-wrap: wrap; gap: 1px; background: var(--line); border: 1px solid var(--line); margin-bottom: 1rem; }
+.figures > div { flex: 1 1 170px; background: #fff; padding: .9rem 1rem; }
+.figures small { display: block; color: var(--muted); }
+.figures strong { font-size: 1.4rem; }
+
+.chart { display: flex; align-items: flex-end; gap: .5rem; height: 160px; }
+.chart > div { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.chart span { width: 100%; max-width: 36px; min-height: 2px; background: var(--brick); }
+.chart small { font-size: .7rem; color: var(--muted); }
+
+.pos-item { display: flex; align-items: center; gap: .4rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: .5rem .75rem; margin-bottom: .4rem; }
+.pos-item .btn { min-width: 2.6rem; }
+
+.receipt { width: 100%; max-width: 320px; background: #fff; padding: 1rem; font: .85rem/1.45 ui-monospace, Consolas, monospace; color: #000; }
+
+@media (max-width: 800px) {
+    .panel { display: block; }
+    .panel-side { padding: .85rem .75rem; }
+    .panel-side nav { display: flex; overflow-x: auto; gap: .25rem; padding-bottom: .25rem; }
+    .panel-side nav a, .panel-side nav button { white-space: nowrap; width: auto; min-height: 42px; }
+    .panel-main { padding: 1rem; }
+    .pos-item { flex-wrap: wrap; }
+    .pos-item > .me-auto { flex: 1 1 100%; }
+    .pos-item .qty { max-width: 76px; }
+}
+
+@media (max-width: 480px) {
+    .panel-main { padding: .75rem; }
+    .figures > div { flex-basis: calc(50% - 1px); }
+    .sheet { padding: .8rem; }
+    .btn-lg { min-height: 46px; }
+}
+
+@media print {
+    body { background: #fff; }
+    .panel { display: block; }
+    .panel-side, .panel-main > h1, .alert { display: none !important; }
+    .panel-main { padding: 0; }
+}
